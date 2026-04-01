@@ -1,0 +1,22 @@
+encryption-simulator/
+ ├─ cmd/ 실행진입점
+ │   ├─ encrypt/
+ │   │   └─ main.go         → 폴더 전체 암호화 (병렬 + 필터)
+ │   └─ decrypt/
+ │       └─ main.go         → 파일 복호화
+ │
+ ├─ internal/
+ │   ├─ crypto/
+ │   │   └─ aes.go          → AES-GCM + PBKDF2 기반 암호화/복호화
+ │   │                      (RSA 사용 안함)
+ │
+ │   ├─ file/
+ │   │   └─ file.go         → 파일 읽기/쓰기
+ │
+ │   └─ key/                → (현재 미사용, 제거 가능)
+ │
+ ├─ testdata/
+ │   ├─ sample.txt
+ │   ├─ sample.xlsx
+ │
+ └─ go.mod
